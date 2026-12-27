@@ -10,7 +10,7 @@ Vyxal j 12-char FizzBuzz
 
 ```text
 Vyxal j
-15ƛ₍₃₅kF½*∑⟇
+15ƛ₍₃₅kF½*∑∴
 ```
 
 ## Run it

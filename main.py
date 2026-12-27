@@ -1,5 +1,5 @@
 from pathlib import*
-S="Vyxal j\n15ƛ₍₃₅kF½*∑⟇"
+S="Vyxal j\n15ƛ₍₃₅kF½*∑∴"
 for d in Path("/output"),Path("."):
  try:
   d.mkdir(parents=True,exist_ok=True)
