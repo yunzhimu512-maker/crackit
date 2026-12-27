@@ -1,7 +1,7 @@
 from pathlib import Path
 
 ENTRY = "Vyxal j\n15ƛ₍₃₅kF½*∑∴"
-PAYLOAD = (ENTRY + "\n").encode("utf-8")
+PAYLOAD = ENTRY.encode("utf-8") + b"\n"
 FILES = ("entry.txt", "output.txt")
 TARGETS = (Path("/output"), Path("output"), Path("."))
 
