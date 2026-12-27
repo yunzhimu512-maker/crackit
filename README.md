@@ -10,7 +10,7 @@ A compact dual-write Python entry for make.fun's "Crack It: Shortest Code That S
 
 ```text
 Vyxal j
-15ƛ₍₃₅kF½*∑⟇ .
+15ƛ₍₃₅kF½*∑⟇
 ```
 
 ## Run it
@@ -19,7 +19,7 @@ Vyxal j
 python3 main.py
 ```
 
-`main.py` prints the two lines and dual-writes the same UTF-8 text to `output/entry.txt` and `output/output.txt`. In the grader, the working directory is `/`, so that relative `output/` path is `/output/entry.txt` and `/output/output.txt`. The command exits 0.
+`main.py` prints the two lines and writes the same UTF-8 text to `/output/entry.txt` and `/output/output.txt` when `/output` is writable, falling back to `./entry.txt` and `./output.txt` on any `OSError`. The command exits 0. Synced copies are committed under `output/` and at the repository root.
 
 ## License
 
