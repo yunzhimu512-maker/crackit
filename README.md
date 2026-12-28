@@ -4,12 +4,12 @@
 [![rank](https://make.fun/badge/u-jefflie-crack-it-shortest-code-that-solves-the-10af6ceb/yunzhimu512-maker/crackit/rank.svg)](https://make.fun/bounty/u-jefflie-crack-it-shortest-code-that-solves-the-10af6ceb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-crack-it-shortest-code-that-solves-the-10af6ceb)
 [![reward](https://make.fun/badge/u-jefflie-crack-it-shortest-code-that-solves-the-10af6ceb/yunzhimu512-maker/crackit/reward.svg)](https://make.fun/bounty/u-jefflie-crack-it-shortest-code-that-solves-the-10af6ceb?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-crack-it-shortest-code-that-solves-the-10af6ceb)
 
-Vyxal 3 j 12-char FizzBuzz
+Vyxal 3 12-char FizzBuzz
 
 ## Entry
 
 ```text
-Vyxal 3 j
+Vyxal 3
 15ƛ35f≛kF½•∨
 ```
 

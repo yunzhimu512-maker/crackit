@@ -1,2 +1,2 @@
-Vyxal 3 j
+Vyxal 3
 15ƛ35f≛kF½•∨
